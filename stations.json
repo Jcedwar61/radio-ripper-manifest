@@ -889,6 +889,14 @@
       "streamUrl": "http://stream.revma.ihrhls.com/zc1501",
       "bitrateKbps": 128,
       "codec": "aac"
+    },
+    {
+      "id": "wcmf-965-rochester",
+      "name": "96.5 WCMF (Rochester)",
+      "genre": "INDIE",
+      "streamUrl": "https://live.amperwave.net/manifest/audacy-wcmffmaac-hlsc.m3u8",
+      "bitrateKbps": 128,
+      "codec": "aac"
     }
   ],
   "shows": [
