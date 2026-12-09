@@ -431,7 +431,8 @@
     {
       "id": "rovers",
       "name": "Rover's Morning Glory",
-      "feedUrl": "https://www.omnycontent.com/d/playlist/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/3d284e75-5e75-4844-944f-b27b014063fb/93514ec9-30e7-47d8-b294-b27b01406418/podcast.rss"
+      "feedUrl": "https://www.omnycontent.com/d/playlist/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/3d284e75-5e75-4844-944f-b27b014063fb/93514ec9-30e7-47d8-b294-b27b01406418/podcast.rss",
+      "fullShowsOnly": true
     },
     {
       "id": "breakroom",
