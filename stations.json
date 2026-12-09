@@ -75,27 +75,11 @@
       "codec": "mp3"
     },
     {
-      "id": "radiobob-numetal",
-      "name": "RADIO BOB Nu Metal",
-      "genre": "NU_METAL",
-      "streamUrl": "https://streams.radiobob.de/numetal/mp3-128/streams.radiobob.de/",
-      "bitrateKbps": 128,
-      "codec": "mp3"
-    },
-    {
       "id": "bcrq",
       "name": "BCRQ Screaming Tree (All Metal)",
       "genre": "NU_METAL",
       "streamUrl": "http://ic2.war1-ga.13c.tel:8000/BCRQ",
       "bitrateKbps": 320,
-      "codec": "mp3"
-    },
-    {
-      "id": "metalcore-bob",
-      "name": "RADIO BOB Metalcore",
-      "genre": "METALCORE",
-      "streamUrl": "https://regiocast.streamabc.net/regc-radiobobmetalcore1855704-mp3-192-1809267",
-      "bitrateKbps": 192,
       "codec": "mp3"
     },
     {
@@ -251,14 +235,6 @@
       "codec": "aac"
     },
     {
-      "id": "90s90s-hiphop",
-      "name": "90s90s HipHop & Rap",
-      "genre": "RAP",
-      "streamUrl": "http://streams.90s90s.de/hiphop/mp3-192/streams.90s90s.de/",
-      "bitrateKbps": 192,
-      "codec": "mp3"
-    },
-    {
       "id": "gangsta-rap-crew",
       "name": "Gangsta Rap Crew Radio",
       "genre": "RAP",
@@ -280,14 +256,6 @@
       "genre": "INDIE",
       "streamUrl": "https://radio.hearme.fm:8056/stream",
       "bitrateKbps": 128,
-      "codec": "mp3"
-    },
-    {
-      "id": "bestofrock-alt",
-      "name": "Best of Rock.FM Alternative",
-      "genre": "INDIE",
-      "streamUrl": "https://bestofrockfm.stream.vip/altrock/mp3-256/bestofrock.fm/",
-      "bitrateKbps": 256,
       "codec": "mp3"
     },
     {
