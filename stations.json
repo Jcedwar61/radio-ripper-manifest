@@ -817,6 +817,78 @@
       "streamUrl": "http://stream.srg-ssr.ch/srgssr/srfvirus/mp3/128",
       "bitrateKbps": 128,
       "codec": "mp3"
+    },
+    {
+      "id": "nu-korna-fm",
+      "name": "Korna FM",
+      "genre": "NU_METAL",
+      "streamUrl": "https://korna-rocks.stream.laut.fm/korna-rocks",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "nu-limp-bizkit-station",
+      "name": "Limp Bizkit Station",
+      "genre": "NU_METAL",
+      "streamUrl": "https://limp-bizkit-station.stream.laut.fm/limp-bizkit-station",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "nu-linkin-park-radio",
+      "name": "Linkin Park Radio",
+      "genre": "NU_METAL",
+      "streamUrl": "https://linkinpark-radio.stream.laut.fm/linkin_park-radio",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "nu-nrj-linkin-park",
+      "name": "NRJ LINKIN PARK",
+      "genre": "NU_METAL",
+      "streamUrl": "https://streaming.nrjaudio.fm/ouvfbfoarp52",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "nu-zeno-fm-linkinpark",
+      "name": "Zeno FM Linkinpark",
+      "genre": "NU_METAL",
+      "streamUrl": "https://stream.zeno.fm/w7gnxdiuuk3tv",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "nu-cyber-rush-music",
+      "name": "CYBER RUSH MUSIC",
+      "genre": "NU_METAL",
+      "streamUrl": "https://radio.sonicpanel.ro:8116/stream",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "nu-102-9-radio-astral",
+      "name": "102.9 Radio Astral",
+      "genre": "NU_METAL",
+      "streamUrl": "https://free.rcast.net/74066",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "nu-radiodellaconcia-rock",
+      "name": "radiodellaconcia-rock",
+      "genre": "NU_METAL",
+      "streamUrl": "https://sr6.inmystream.it/proxy/claudio/stream",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "nu-m-n-radyjo",
+      "name": "M&N RADYJO",
+      "genre": "NU_METAL",
+      "streamUrl": "https://radio.castpol.pl:8270/radio.mp3",
+      "bitrateKbps": 192,
+      "codec": "mp3"
     }
   ],
   "shows": [
