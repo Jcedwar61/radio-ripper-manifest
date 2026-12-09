@@ -819,14 +819,6 @@
       "codec": "mp3"
     },
     {
-      "id": "nu-korna-fm",
-      "name": "Korna FM",
-      "genre": "NU_METAL",
-      "streamUrl": "https://korna-rocks.stream.laut.fm/korna-rocks",
-      "bitrateKbps": 128,
-      "codec": "mp3"
-    },
-    {
       "id": "nu-limp-bizkit-station",
       "name": "Limp Bizkit Station",
       "genre": "NU_METAL",
