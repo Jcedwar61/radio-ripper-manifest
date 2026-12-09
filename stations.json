@@ -1,0 +1,447 @@
+{
+  "version": 1,
+  "updated": "2026-12-09",
+  "stations": [
+    {
+      "id": "1000hiphop",
+      "name": "1000 Hiphop",
+      "genre": "RAP",
+      "streamUrl": "http://1000hiphop.stream.laut.fm/1000hiphop",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "somafm-metal",
+      "name": "SomaFM Metal Detector",
+      "genre": "METALCORE",
+      "streamUrl": "https://ice1.somafm.com/metal-128-mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "qcindie",
+      "name": "QCIndie.com",
+      "genre": "INDIE",
+      "streamUrl": "http://stream.qcindie.com:80/live",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "indiradio",
+      "name": "InDiRaDio",
+      "genre": "INDIE",
+      "streamUrl": "http://indi-radio.indi-art-culture.com:2180/stream",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "athensnoise",
+      "name": "Athensnoise.rocks",
+      "genre": "INDIE",
+      "streamUrl": "https://radio.athensnoise.rocks/listen/athensnoise.rocks/radio.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "kure",
+      "name": "88.5 KURE",
+      "genre": "INDIE",
+      "streamUrl": "http://kure-network.stuorg.iastate.edu:8000/KUREBroadcastMQ",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "kexp",
+      "name": "KEXP 90.3",
+      "genre": "INDIE",
+      "streamUrl": "https://kexp-mp3-128.streamguys1.com/kexp128.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "181oldschool",
+      "name": "181.FM Old School Hip-Hop & R&B",
+      "genre": "RAP",
+      "streamUrl": "http://listen.181fm.com/181-oldschool_128k.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "1live-hiphop",
+      "name": "1LIVE Hip-Hop & R&B (WDR)",
+      "genre": "RAP",
+      "streamUrl": "https://wdr-1live-hiphoprnb.icecast.wdr.de/wdr/1live/hiphoprnb/mp3/128/stream.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "radiobob-numetal",
+      "name": "RADIO BOB Nu Metal",
+      "genre": "NU_METAL",
+      "streamUrl": "https://streams.radiobob.de/numetal/mp3-128/streams.radiobob.de/",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "bcrq",
+      "name": "BCRQ Screaming Tree (All Metal)",
+      "genre": "NU_METAL",
+      "streamUrl": "http://ic2.war1-ga.13c.tel:8000/BCRQ",
+      "bitrateKbps": 320,
+      "codec": "mp3"
+    },
+    {
+      "id": "metalcore-bob",
+      "name": "RADIO BOB Metalcore",
+      "genre": "METALCORE",
+      "streamUrl": "https://regiocast.streamabc.net/regc-radiobobmetalcore1855704-mp3-192-1809267",
+      "bitrateKbps": 192,
+      "codec": "mp3"
+    },
+    {
+      "id": "hearme-metalcore",
+      "name": "HearMe Metalcore",
+      "genre": "METALCORE",
+      "streamUrl": "https://radio.hearme.fm:8468/stream",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "static-flow",
+      "name": "STATIC FLOW - MOSH RADIO",
+      "genre": "METALCORE",
+      "streamUrl": "http://ec2.yesstreaming.net:5170/stream",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "mma-radio",
+      "name": "MMA Radio",
+      "genre": "METALCORE",
+      "streamUrl": "http://stream.laut.fm/mma-radio",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "core-mix",
+      "name": "Core Mix",
+      "genre": "METALCORE",
+      "streamUrl": "http://stream.laut.fm/core-mix",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "beatdownx",
+      "name": "Beatdownx",
+      "genre": "HARDCORE",
+      "streamUrl": "http://stream.laut.fm/beatdownx",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "hardcore-predictor",
+      "name": "Hardcore Predictor FM",
+      "genre": "HARDCORE",
+      "streamUrl": "https://azura.hpsbassline.club/listen/hardcore_predictorfm/radio.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "hardcorebest",
+      "name": "hardcorebestFM",
+      "genre": "HARDCORE",
+      "streamUrl": "https://fm.hardbest.cn/listen/hardcore/radio.mp3",
+      "bitrateKbps": 192,
+      "codec": "mp3"
+    },
+    {
+      "id": "caprice-deathcore",
+      "name": "Radio Caprice Deathcore",
+      "genre": "DEATHCORE",
+      "streamUrl": "http://79.111.14.76:8002/deathcore",
+      "bitrateKbps": 48,
+      "codec": "aac"
+    },
+    {
+      "id": "bang-radio",
+      "name": "Bang! Radio (Death Metal)",
+      "genre": "DEATHCORE",
+      "streamUrl": "http://stream.laut.fm/bang",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "thrashking",
+      "name": "Thrashking Radio (Death / Thrash)",
+      "genre": "DEATHCORE",
+      "streamUrl": "http://thrashking.stream.laut.fm/thrashking",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "laut-deathmetal",
+      "name": "Deathmetal (laut.fm)",
+      "genre": "DEATHCORE",
+      "streamUrl": "http://stream.laut.fm/deathmetal",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "caprice-deathcore-2",
+      "name": "Radio Caprice Deathcore (channel 2)",
+      "genre": "DEATHCORE",
+      "streamUrl": "http://79.111.14.76:8004/deathcore",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "caprice-brutal-death",
+      "name": "Radio Caprice Brutal Death Metal",
+      "genre": "DEATHCORE",
+      "streamUrl": "http://79.111.119.111:8000/brutaldeathmetal",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "caprice-melodic-death",
+      "name": "Radio Caprice Melodic Death Metal",
+      "genre": "DEATHCORE",
+      "streamUrl": "http://79.120.77.11:8002/melodicdeath",
+      "bitrateKbps": 48,
+      "codec": "aac"
+    },
+    {
+      "id": "caprice-technical-death",
+      "name": "Radio Caprice Technical Death Metal",
+      "genre": "DEATHCORE",
+      "streamUrl": "http://79.120.77.11:8002/techdeathmetal",
+      "bitrateKbps": 48,
+      "codec": "aac"
+    },
+    {
+      "id": "chronix-metalcore",
+      "name": "ChroniX Radio Metalcore",
+      "genre": "METALCORE",
+      "streamUrl": "http://usa17.fastcast4u.com:5508/stream",
+      "bitrateKbps": 320,
+      "codec": "mp3"
+    },
+    {
+      "id": "core-radio",
+      "name": "CORE Radio",
+      "genre": "METALCORE",
+      "streamUrl": "http://194.58.97.117:8000/coreradio",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "hardcore-radio-nl",
+      "name": "Hardcore Radio NL",
+      "genre": "HARDCORE",
+      "streamUrl": "http://shoutcast1.hardcoreradio.nl/",
+      "bitrateKbps": 256,
+      "codec": "mp3"
+    },
+    {
+      "id": "caprice-beatdown",
+      "name": "Radio Caprice Beatdown / Moshcore",
+      "genre": "HARDCORE",
+      "streamUrl": "http://79.111.14.76:8002/beatdown",
+      "bitrateKbps": 48,
+      "codec": "aac"
+    },
+    {
+      "id": "90s90s-hiphop",
+      "name": "90s90s HipHop & Rap",
+      "genre": "RAP",
+      "streamUrl": "http://streams.90s90s.de/hiphop/mp3-192/streams.90s90s.de/",
+      "bitrateKbps": 192,
+      "codec": "mp3"
+    },
+    {
+      "id": "gangsta-rap-crew",
+      "name": "Gangsta Rap Crew Radio",
+      "genre": "RAP",
+      "streamUrl": "https://stream.zeno.fm/ivdufrl7q0quv",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "2000fm-rnb-hiphop",
+      "name": "2000 FM R&B & Hip-Hop",
+      "genre": "RAP",
+      "streamUrl": "http://bigrradio.cdnstream1.com/5105_128",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "hearme-indie-rock",
+      "name": "HearMe Indie Rock",
+      "genre": "INDIE",
+      "streamUrl": "https://radio.hearme.fm:8056/stream",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "bestofrock-alt",
+      "name": "Best of Rock.FM Alternative",
+      "genre": "INDIE",
+      "streamUrl": "https://bestofrockfm.stream.vip/altrock/mp3-256/bestofrock.fm/",
+      "bitrateKbps": 256,
+      "codec": "mp3"
+    },
+    {
+      "id": "somafm-indiepop",
+      "name": "SomaFM Indie Pop Rocks",
+      "genre": "INDIE",
+      "streamUrl": "https://ice2.somafm.com/indiepop-128-aac",
+      "bitrateKbps": 128,
+      "codec": "aac"
+    },
+    {
+      "id": "bigr-emo-poppunk",
+      "name": "Big R Radio - Emo + Pop Punk",
+      "genre": "EASYCORE",
+      "streamUrl": "https://bigrradio.cdnstream1.com/5257_128",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "caprice-poppunk",
+      "name": "Radio Caprice Pop Punk",
+      "genre": "EASYCORE",
+      "streamUrl": "http://79.111.14.76:8002/poppunk",
+      "bitrateKbps": 48,
+      "codec": "aac"
+    },
+    {
+      "id": "numetal-jubstones",
+      "name": "NuMetal 1.0",
+      "genre": "NU_METAL",
+      "streamUrl": "https://stream.zeno.fm/zg3ps1ckoeiuv",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "caprice-numetal",
+      "name": "Radio Caprice Nu Metal",
+      "genre": "NU_METAL",
+      "streamUrl": "http://79.111.14.76:8002/numetal",
+      "bitrateKbps": 48,
+      "codec": "aac"
+    },
+    {
+      "id": "laut-metalcore",
+      "name": "Laut.fm Metalcore",
+      "genre": "METALCORE",
+      "streamUrl": "https://metalcore.stream.laut.fm/metalcore",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "caprice-melodic-metalcore",
+      "name": "Radio Caprice Melodic Metalcore",
+      "genre": "METALCORE",
+      "streamUrl": "http://79.111.14.76:8002/melodicmetalcore",
+      "bitrateKbps": 48,
+      "codec": "aac"
+    },
+    {
+      "id": "radcap-metalcore",
+      "name": "RadCap Metalcore",
+      "genre": "METALCORE",
+      "streamUrl": "http://79.120.39.202:8004/metalcore",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "masters-of-hardcore",
+      "name": "Masters of Hardcore Radio",
+      "genre": "HARDCORE",
+      "streamUrl": "http://shoutcast3.hardcoreradio.nl/",
+      "bitrateKbps": 256,
+      "codec": "mp3"
+    },
+    {
+      "id": "hardcore-power",
+      "name": "Hardcore Power Radio",
+      "genre": "HARDCORE",
+      "streamUrl": "https://hardcorepower.beheerstream.nl/8012/stream",
+      "bitrateKbps": 192,
+      "codec": "mp3"
+    },
+    {
+      "id": "laut-hardcore",
+      "name": "Laut.fm Hardcore",
+      "genre": "HARDCORE",
+      "streamUrl": "https://hardcore.stream.laut.fm/hardcore",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "hardcoreradio-cz",
+      "name": "HARDCORERADIO.CZ",
+      "genre": "HARDCORE",
+      "streamUrl": "https://radio.hardcoreradio.cz/listen/hardcore_radio/radio.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "radcap-hardcore-rap",
+      "name": "RadCap Hardcore Rap",
+      "genre": "RAP",
+      "streamUrl": "http://79.120.39.202:8004/hardcorerap",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "caprice-rapcore",
+      "name": "Radio Caprice Rapcore",
+      "genre": "RAP",
+      "streamUrl": "http://79.111.119.111:8002/rapcore",
+      "bitrateKbps": 48,
+      "codec": "aac"
+    },
+    {
+      "id": "exclusive-50cent",
+      "name": "Exclusively 50 Cent",
+      "genre": "RAP",
+      "streamUrl": "https://streaming.exclusive.radio/er/50cent/icecast.audio",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "emocore-laut",
+      "name": "Emocore",
+      "genre": "EASYCORE",
+      "streamUrl": "https://emocore.stream.laut.fm/emocore",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "caprice-screamo",
+      "name": "Radio Caprice Screamo / Emo",
+      "genre": "EASYCORE",
+      "streamUrl": "http://79.111.119.111:8000/screamoemo",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    }
+  ],
+  "shows": [
+    {
+      "id": "rovers",
+      "name": "Rover's Morning Glory",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/98a2599f-cd9b-4f2a-9be4-b22c00e585f2/3d284e75-5e75-4844-944f-b27b014063fb/93514ec9-30e7-47d8-b294-b27b01406418/podcast.rss"
+    },
+    {
+      "id": "breakroom",
+      "name": "The Break Room (WCMF 96.5)",
+      "feedUrl": "https://rss.amperwave.net/v2/feed/audacy/dda7eb30621545be4fc917cd96208e34"
+    },
+    {
+      "id": "innerloop",
+      "name": "The Innerloop Podcast",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:132014958/sounds.rss"
+    }
+  ]
+}
