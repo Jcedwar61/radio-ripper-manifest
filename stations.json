@@ -424,7 +424,7 @@
       "genre": "RAP",
       "streamUrl": "https://tntradio.hostingradio.ru:8027/hhr128.mp3",
       "bitrateKbps": 160,
-      "codec": "mp3"
+      "codec": "aac"
     },
     {
       "id": "fip-hiphop",
@@ -767,14 +767,6 @@
       "name": "Hot 108 JAMZ",
       "genre": "RAP",
       "streamUrl": "http://sc.hot108.com:4000/",
-      "bitrateKbps": 128,
-      "codec": "mp3"
-    },
-    {
-      "id": "wdr-1live-hiphop",
-      "name": "1LIVE HipHop (WDR)",
-      "genre": "RAP",
-      "streamUrl": "http://wdr-1live-hiphop.icecast.wdr.de/wdr/1live/hiphop/mp3/128/stream",
       "bitrateKbps": 128,
       "codec": "mp3"
     },
