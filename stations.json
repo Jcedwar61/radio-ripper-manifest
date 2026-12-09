@@ -505,6 +505,262 @@
       "streamUrl": "http://strm112.1.fm/x_mobile_mp3",
       "bitrateKbps": 256,
       "codec": "mp3"
+    },
+    {
+      "id": "fm-crn---east-coast-rap",
+      "name": "CRN - East Coast Rap",
+      "genre": "RAP",
+      "streamUrl": "http://79.111.14.76:8000/eastcoastrap",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-crn---old-school-hip-hop-rap",
+      "name": "CRN - Old School Hip-Hop/Rap",
+      "genre": "RAP",
+      "streamUrl": "http://213.141.131.10:8000/oldschoolhiphop",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-crn---southern-rap-hip-hop-crunk",
+      "name": "CRN - Southern Rap/Hip-Hop/Crunk",
+      "genre": "RAP",
+      "streamUrl": "http://79.111.119.111:8000/southernrap",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-crn---uk-rap-hip-hop",
+      "name": "CRN - UK Rap/Hip-Hop",
+      "genre": "RAP",
+      "streamUrl": "http://213.141.131.10:8000/ukhiphop",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-crn---cloud-rap-trillwave",
+      "name": "CRN - Cloud Rap/Trillwave",
+      "genre": "RAP",
+      "streamUrl": "http://213.141.131.10:8000/cloudrap",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-crn---memphis-rap-hip-hop",
+      "name": "CRN - Memphis Rap/Hip-Hop",
+      "genre": "RAP",
+      "streamUrl": "http://213.141.131.10:8000/memphisrap",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-crn---hardcore-rap-horrorcore",
+      "name": "CRN - Hardcore Rap/Horrorcore",
+      "genre": "RAP",
+      "streamUrl": "http://79.120.39.202:8000/hardcorerap",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-radio-caprice---underground-rap",
+      "name": "Radio Caprice - Underground Rap",
+      "genre": "RAP",
+      "streamUrl": "http://79.111.14.76:8000/undergroundrap",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-radio-caprice---west-coast-hip-hop--gang",
+      "name": "Radio Caprice - West Coast Hip-Hop, Gangsta Rap, G-Funk 320k",
+      "genre": "RAP",
+      "streamUrl": "http://79.120.39.202:8004/gangstarap",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-1000-hiphop",
+      "name": "1000 Hiphop",
+      "genre": "RAP",
+      "streamUrl": "http://stream.laut.fm/1000hiphop",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-oldschool-hiphop",
+      "name": "OLDSCHOOL HIPHOP",
+      "genre": "RAP",
+      "streamUrl": "http://stream.laut.fm/oldschool-hiphop",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-lowride-life-radio",
+      "name": "Lowride Life Radio",
+      "genre": "RAP",
+      "streamUrl": "https://stream.lowrideliferadio.com/stream",
+      "bitrateKbps": 320,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-reprezent-radio",
+      "name": "Reprezent Radio",
+      "genre": "RAP",
+      "streamUrl": "https://radio.canstream.co.uk:8022/live.mp3",
+      "bitrateKbps": 320,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-labr-love-a-brother-radio",
+      "name": "LABR Love a Brother Radio",
+      "genre": "RAP",
+      "streamUrl": "http://23.81.33.82:24914/stream",
+      "bitrateKbps": 320,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-allzic-radio-rap",
+      "name": "Allzic Radio Rap",
+      "genre": "RAP",
+      "streamUrl": "http://allzic01.ice.infomaniak.ch/allzic01.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-radio-105---rap-italia",
+      "name": "Radio 105 - Rap Italia",
+      "genre": "RAP",
+      "streamUrl": "http://icy.unitedradio.it/105RapItalia.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-radcap---melodic-metalcore",
+      "name": "RadCap - Melodic Metalcore",
+      "genre": "METALCORE",
+      "streamUrl": "http://79.111.14.76:8004/melodicmetalcore",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-radcap---nu-metal",
+      "name": "RadCap - Nu Metal",
+      "genre": "NU_METAL",
+      "streamUrl": "http://79.111.14.76:8004/numetal",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-radio-caprice---nu-metal",
+      "name": "Radio Caprice - Nu Metal",
+      "genre": "NU_METAL",
+      "streamUrl": "http://79.111.14.76:8000/numetal",
+      "bitrateKbps": 320,
+      "codec": "aac"
+    },
+    {
+      "id": "fm-8radio",
+      "name": "8Radio",
+      "genre": "INDIE",
+      "streamUrl": "https://stream.rcast.net/66127",
+      "bitrateKbps": 320,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-oxygen-indie",
+      "name": "Oxygen Indie",
+      "genre": "INDIE",
+      "streamUrl": "https://oxygenmusic.hu:8443/oxygenindie",
+      "bitrateKbps": 320,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-kracradio-indie",
+      "name": "KracRadio Indie",
+      "genre": "INDIE",
+      "streamUrl": "https://stream.kracradio.com/listen/indie/radio.mp3",
+      "bitrateKbps": 192,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-pinguin-indie",
+      "name": "Pinguin Indie",
+      "genre": "INDIE",
+      "streamUrl": "http://streams.pinguinradio.com/PinguinRadio192.mp3",
+      "bitrateKbps": 192,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-npo-3fm-alternative",
+      "name": "NPO 3FM Alternative",
+      "genre": "INDIE",
+      "streamUrl": "http://icecast.omroep.nl/3fm-alternative-mp3",
+      "bitrateKbps": 192,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-indieselect",
+      "name": "Indieselect",
+      "genre": "INDIE",
+      "streamUrl": "http://stream.laut.fm/indieselect",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-indie-experience",
+      "name": "Indie Experience",
+      "genre": "INDIE",
+      "streamUrl": "http://stream.laut.fm/indie_experience",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-100indie",
+      "name": "100Indie",
+      "genre": "INDIE",
+      "streamUrl": "https://stream.laut.fm/100indie",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-indie-party",
+      "name": "Indie Party",
+      "genre": "INDIE",
+      "streamUrl": "https://indieparty.stream.laut.fm/indieparty?",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-the-indie-beat-radio---rock-channel",
+      "name": "The Indie Beat Radio - Rock Channel",
+      "genre": "INDIE",
+      "streamUrl": "https://azura.theindiebeat.fm/listen/the_indie_beat_radio_-_rock/radio.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-static---90s---2000s-alt-rock",
+      "name": "Static  90s & 2000s Alt Rock",
+      "genre": "INDIE",
+      "streamUrl": "https://r.bgp.rodeo/listen/static/radio.mp3",
+      "bitrateKbps": 320,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-radio-srf-virus---indie-rock",
+      "name": "Radio SRF Virus - Indie Rock",
+      "genre": "INDIE",
+      "streamUrl": "http://streaming.swisstxt.ch/m/drsvirus/mp3_128",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "fm-indie-pop",
+      "name": "Indie Pop",
+      "genre": "INDIE",
+      "streamUrl": "https://indiepopradio.com.uy/stream",
+      "bitrateKbps": 192,
+      "codec": "aac"
     }
   ],
   "shows": [
