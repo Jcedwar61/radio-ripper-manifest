@@ -761,6 +761,62 @@
       "streamUrl": "https://indiepopradio.com.uy/stream",
       "bitrateKbps": 192,
       "codec": "aac"
+    },
+    {
+      "id": "hot108-jamz",
+      "name": "Hot 108 JAMZ",
+      "genre": "RAP",
+      "streamUrl": "http://sc.hot108.com:4000/",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "wdr-1live-hiphop",
+      "name": "1LIVE HipHop (WDR)",
+      "genre": "RAP",
+      "streamUrl": "http://wdr-1live-hiphop.icecast.wdr.de/wdr/1live/hiphop/mp3/128/stream",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "bremen-vier-hiphop",
+      "name": "Bremen Vier Hip-Hop",
+      "genre": "RAP",
+      "streamUrl": "https://icecast.radiobremen.de/rb/webchannel8/mp3/128/stream.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "radio105-trap",
+      "name": "Radio 105 Trap",
+      "genre": "RAP",
+      "streamUrl": "http://icecast.unitedradio.it/105Trap.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "radio105-hiphop-rnb",
+      "name": "Radio 105 HipHop & R&B",
+      "genre": "RAP",
+      "streamUrl": "http://icy.unitedradio.it/105HipHopRnB.mp3",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "fip-metal",
+      "name": "FIP Metal (Radio France)",
+      "genre": "NU_METAL",
+      "streamUrl": "https://icecast.radiofrance.fr/fipmetal-hifi.aac?id=radiofrance",
+      "bitrateKbps": 192,
+      "codec": "aac"
+    },
+    {
+      "id": "srf-virus",
+      "name": "SRF Virus",
+      "genre": "INDIE",
+      "streamUrl": "http://stream.srg-ssr.ch/srgssr/srfvirus/mp3/128",
+      "bitrateKbps": 128,
+      "codec": "mp3"
     }
   ],
   "shows": [
