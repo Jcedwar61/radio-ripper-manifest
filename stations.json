@@ -873,6 +873,14 @@
       "streamUrl": "https://radio.castpol.pl:8270/radio.mp3",
       "bitrateKbps": 192,
       "codec": "mp3"
+    },
+    {
+      "id": "wmms-1007",
+      "name": "100.7 WMMS The Buzzard (Cleveland)",
+      "genre": "INDIE",
+      "streamUrl": "http://stream.revma.ihrhls.com/zc1741",
+      "bitrateKbps": 128,
+      "codec": "aac"
     }
   ],
   "shows": [
