@@ -881,6 +881,14 @@
       "streamUrl": "http://stream.revma.ihrhls.com/zc1741",
       "bitrateKbps": 128,
       "codec": "aac"
+    },
+    {
+      "id": "rock-951-rochester",
+      "name": "ROCK 95.1 (Rochester)",
+      "genre": "INDIE",
+      "streamUrl": "http://stream.revma.ihrhls.com/zc1501",
+      "bitrateKbps": 128,
+      "codec": "aac"
     }
   ],
   "shows": [
