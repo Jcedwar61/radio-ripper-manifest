@@ -393,6 +393,118 @@
       "streamUrl": "http://79.111.119.111:8000/screamoemo",
       "bitrateKbps": 320,
       "codec": "aac"
+    },
+    {
+      "id": "radiometalon-toxic",
+      "name": "Radio Metal On: Toxic",
+      "genre": "METALCORE",
+      "streamUrl": "https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3",
+      "bitrateKbps": 192,
+      "codec": "mp3"
+    },
+    {
+      "id": "onlineradio-metal",
+      "name": "0nlineradio Metal",
+      "genre": "NU_METAL",
+      "streamUrl": "https://stream.0nlineradio.com/metal",
+      "bitrateKbps": 192,
+      "codec": "mp3"
+    },
+    {
+      "id": "westcoast-gfunk",
+      "name": "West Coast G-Funk & Hip-Hop",
+      "genre": "RAP",
+      "streamUrl": "https://r.bgp.rodeo/listen/west_coast/radio.mp3",
+      "bitrateKbps": 320,
+      "codec": "mp3"
+    },
+    {
+      "id": "hiphop-radio-ru",
+      "name": "Hip Hop Radio",
+      "genre": "RAP",
+      "streamUrl": "https://tntradio.hostingradio.ru:8027/hhr128.mp3",
+      "bitrateKbps": 160,
+      "codec": "mp3"
+    },
+    {
+      "id": "fip-hiphop",
+      "name": "FIP Hip Hop",
+      "genre": "RAP",
+      "streamUrl": "http://icecast.radiofrance.fr/fiphiphop-hifi.aac",
+      "bitrateKbps": 192,
+      "codec": "aac"
+    },
+    {
+      "id": "trap-radio",
+      "name": "Trap Radio",
+      "genre": "RAP",
+      "streamUrl": "https://trapradio.streamingmedia.it/play",
+      "bitrateKbps": 131,
+      "codec": "aac"
+    },
+    {
+      "id": "mrg-planet-hiphop",
+      "name": "Planet HipHop (MRG)",
+      "genre": "RAP",
+      "streamUrl": "http://listen.mrg.fm:8100/stream",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "urban-hiphop-hits",
+      "name": "Urban Radio Hip Hop Hits",
+      "genre": "RAP",
+      "streamUrl": "http://hydra.cdnstream.com/1525_128",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "urban-all-hiphop",
+      "name": "Urban Radio All The Hip Hop Hits",
+      "genre": "RAP",
+      "streamUrl": "http://hydra.cdnstream.com/1537_128",
+      "bitrateKbps": 128,
+      "codec": "mp3"
+    },
+    {
+      "id": "reyfm-usrap",
+      "name": "REYFM US Rap",
+      "genre": "RAP",
+      "streamUrl": "https://listen.reyfm.de/usrap_192kbps.mp3",
+      "bitrateKbps": 192,
+      "codec": "mp3"
+    },
+    {
+      "id": "kexp",
+      "name": "KEXP 90.3 Seattle",
+      "genre": "INDIE",
+      "streamUrl": "https://kexp.streamguys1.com/kexp160.aac",
+      "bitrateKbps": 160,
+      "codec": "aac"
+    },
+    {
+      "id": "indie-x-fm",
+      "name": "Indie X FM",
+      "genre": "INDIE",
+      "streamUrl": "http://kathy.torontocast.com:2690/stream",
+      "bitrateKbps": 320,
+      "codec": "mp3"
+    },
+    {
+      "id": "independent-fm",
+      "name": "The Independent FM",
+      "genre": "INDIE",
+      "streamUrl": "https://listen.radioking.com/radio/293701/stream/340084",
+      "bitrateKbps": 320,
+      "codec": "mp3"
+    },
+    {
+      "id": "1fm-alt-rock-x",
+      "name": "1.FM Alternative Rock X Hits",
+      "genre": "INDIE",
+      "streamUrl": "http://strm112.1.fm/x_mobile_mp3",
+      "bitrateKbps": 256,
+      "codec": "mp3"
     }
   ],
   "shows": [
